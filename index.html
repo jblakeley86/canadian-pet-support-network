@@ -56,6 +56,14 @@ main {
   padding: 18px;
 }
 
+.notice {
+  background: #fff3d9;
+  padding: 16px;
+  border-left: 5px solid #d99b25;
+  border-radius: 6px;
+  margin: 12px 0 22px;
+}
+
 .emergency {
   background: #a62828;
   color: white;
@@ -79,10 +87,6 @@ main {
   border-radius: 7px;
   font-weight: bold;
   text-decoration: none;
-}
-
-.emergency a.animal-health-link {
-  color: #174d59;
 }
 
 .section-title {
@@ -111,13 +115,6 @@ main {
 .card a {
   color: #176477;
   font-weight: bold;
-}
-
-.notice {
-  background: #fff3d9;
-  padding: 16px;
-  border-left: 5px solid #d99b25;
-  border-radius: 6px;
 }
 
 footer {
@@ -179,25 +176,24 @@ footer {
 
 <main>
 
+  <!-- DISCLAIMER ABOVE EMERGENCY ICON -->
+
+  <div class="notice">
+    <strong>Important emergency disclaimer:</strong>
+    This website provides educational information only. It does not
+    replace veterinary assessment, diagnosis or treatment. Always
+    contact a veterinarian or emergency veterinary hospital as soon
+    as possible. Do not delay emergency care to follow online instructions.
+  </div>
+
+  <!-- ORIGINAL EMERGENCY CALLOUT -->
+
   <section class="emergency" id="emergency">
     <h2>🚨 PET OR ANIMAL EMERGENCY?</h2>
 
     <p>
-      Need help preparing for an emergency or protecting your animals?
-      Start with these animal health resources.
-    </p>
-
-    <a
-      class="animal-health-link"
-      href="https://albertaanimalhealthsource.ca/content/pet-emergency-preparedness"
-      target="_blank"
-      rel="noopener noreferrer">
-      ALBERTA ANIMAL HEALTH SOURCE
-    </a>
-
-    <p style="margin-top:22px;">
-      Looking for practical first-aid guidance?
-      Explore our CPSN emergency guide while arranging professional help.
+      Need help with an animal emergency?
+      Find practical information and guidance here.
     </p>
 
     <a href="emergency.html">
@@ -227,40 +223,6 @@ footer {
       <a href="pet-resources.html">Explore resources →</a>
     </section>
 
-  </div>
-
-  <h2 class="section-title">Emergency resources for all animals</h2>
-
-  <div class="cards">
-    <div class="card">
-      <h3>🐶 Dogs</h3>
-      <p>Dog-specific emergency first aid.</p>
-    </div>
-
-    <div class="card">
-      <h3>🐱 Cats</h3>
-      <p>Cat-specific emergency first aid.</p>
-    </div>
-
-    <div class="card">
-      <h3>🐰 Exotic Animals</h3>
-      <p>Small mammals, birds and reptiles.</p>
-    </div>
-
-    <div class="card">
-      <h3>🐴 Farm Animals</h3>
-      <p>Horses, cattle, sheep, goats and more.</p>
-    </div>
-  </div>
-
-  <h2 class="section-title">Important information</h2>
-
-  <div class="notice">
-    <strong>Emergency disclaimer:</strong>
-    This website provides educational information only. It does not
-    replace veterinary assessment, diagnosis or treatment. Always
-    contact a veterinarian or emergency veterinary hospital as soon
-    as possible. Do not delay emergency care to follow online instructions.
   </div>
 
 </main>
