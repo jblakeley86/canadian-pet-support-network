@@ -7,9 +7,7 @@
 <title>Canadian Pet Support Network</title>
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -26,14 +24,8 @@ header {
   padding: 30px 15px;
 }
 
-header h1 {
-  margin: 0;
-  font-size: 27px;
-}
-
-header p {
-  margin: 8px 0 0;
-}
+header h1 { margin: 0; font-size: 27px; }
+header p { margin: 8px 0 0; }
 
 nav {
   display: flex;
@@ -51,21 +43,11 @@ nav a {
   text-decoration: none;
   padding: 9px 13px;
   border-radius: 7px;
-  transition: background 0.2s;
 }
 
 nav a:hover {
   background: #245662;
   color: white;
-}
-
-nav a.play-link {
-  background: #76518f;
-  color: white;
-}
-
-nav a.play-link:hover {
-  background: #604075;
 }
 
 main {
@@ -97,6 +79,10 @@ main {
   border-radius: 7px;
   font-weight: bold;
   text-decoration: none;
+}
+
+.emergency a.animal-health-link {
+  color: #174d59;
 }
 
 .section-title {
@@ -138,28 +124,41 @@ footer {
   background: #174d59;
   color: white;
   text-align: center;
-  padding: 22px;
+  padding: 25px 18px;
   margin-top: 35px;
 }
 
+.play-bottom {
+  text-align: center;
+  padding: 25px 15px 32px;
+  background: #f0e9f5;
+}
+
+.play-bottom a {
+  display: inline-block;
+  background: #76518f;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 13px 25px;
+  border-radius: 9px;
+}
+
+.play-bottom a:hover {
+  background: #604075;
+}
+
+.play-bottom p {
+  margin: 0 0 12px;
+  color: #49365b;
+}
+
 @media (max-width: 480px) {
-  nav {
-    gap: 5px;
-    padding: 10px 6px;
-  }
-
-  nav a {
-    font-size: 14px;
-    padding: 8px 9px;
-  }
-
-  header h1 {
-    font-size: 24px;
-  }
-
-  .emergency h2 {
-    font-size: 23px;
-  }
+  nav { gap: 5px; padding: 10px 6px; }
+  nav a { font-size: 14px; padding: 8px 9px; }
+  header h1 { font-size: 24px; }
+  .emergency h2 { font-size: 23px; }
 }
 </style>
 </head>
@@ -176,18 +175,34 @@ footer {
   <a href="financial-assistance.html">Financial Assistance</a>
   <a href="rescues.html">Rescues &amp; Shelters</a>
   <a href="pet-resources.html">Pet Resources</a>
-  <a href="paws-and-play.html" class="play-link">🐾 Paws &amp; Play</a>
 </nav>
 
 <main>
 
   <section class="emergency" id="emergency">
     <h2>🚨 PET OR ANIMAL EMERGENCY?</h2>
+
     <p>
-      Not near a veterinary clinic? Find practical first-aid guidance
-      while arranging professional help.
+      Need help preparing for an emergency or protecting your animals?
+      Start with these animal health resources.
     </p>
-    <a href="emergency.html">START EMERGENCY GUIDE</a>
+
+    <a
+      class="animal-health-link"
+      href="https://albertaanimalhealthsource.ca/content/pet-emergency-preparedness"
+      target="_blank"
+      rel="noopener noreferrer">
+      ALBERTA ANIMAL HEALTH SOURCE
+    </a>
+
+    <p style="margin-top:22px;">
+      Looking for practical first-aid guidance?
+      Explore our CPSN emergency guide while arranging professional help.
+    </p>
+
+    <a href="emergency.html">
+      OPEN CPSN EMERGENCY GUIDE
+    </a>
   </section>
 
   <h2 class="section-title">How can we help?</h2>
@@ -196,25 +211,19 @@ footer {
 
     <section class="card" id="financial">
       <h3>❤️ Veterinary Financial Assistance</h3>
-      <p>
-        Explore Canadian programs that may help with veterinary expenses.
-      </p>
+      <p>Explore Canadian programs that may help with veterinary expenses.</p>
       <a href="financial-assistance.html">Find assistance →</a>
     </section>
 
     <section class="card" id="rescues">
       <h3>🐾 Rescues &amp; Shelters</h3>
-      <p>
-        Find animal rescues, shelters and surrender resources.
-      </p>
+      <p>Find animal rescues, shelters and surrender resources.</p>
       <a href="rescues.html">Explore directory →</a>
     </section>
 
     <section class="card" id="resources">
       <h3>📚 Pet Health &amp; Safety</h3>
-      <p>
-        Learn about toxins, prevention, pet safety and emergency preparedness.
-      </p>
+      <p>Learn about toxins, prevention, pet safety and emergency preparedness.</p>
       <a href="pet-resources.html">Explore resources →</a>
     </section>
 
@@ -260,6 +269,11 @@ footer {
   <p>Canadian Pet Support Network</p>
   <p>Making veterinary care more accessible for pets across Canada.</p>
 </footer>
+
+<section class="play-bottom">
+  <p>🐾 A little fun for a good cause</p>
+  <a href="paws-and-play.html">🐾 Explore Paws &amp; Play</a>
+</section>
 
 </body>
 </html>
